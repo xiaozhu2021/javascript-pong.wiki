@@ -1,5 +1,7 @@
-Welcome to the javascript-pong wiki!
+Welcome!
+
 # 分数榜
+
 | 分数榜 | 名称 | 分数 | 排 |
 | ------- | ------ | ------ | --------- |
 | TOP1    | xiaozhu2007 | 1150 | 7 |
@@ -17,3 +19,6 @@ Welcome to the javascript-pong wiki!
 | TOP13   |        |        |
 | TOP14   |        |        |
 | TOP15   |        |        |
+
+
+记得将分数发送给2530665121@qq.com!
